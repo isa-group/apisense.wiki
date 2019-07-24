@@ -6,4 +6,4 @@ To update the changes the following command must be executed from frontend folde
 
 In order to work with APISense middleware and test it at the same time in an external service, the middleware can be loaded directly from the APISense project folder, for example:
 
-`app.use(require('C:\Users\Ale\Desktop\Desk\ISA\APISENSE\middleware')())`
+`app.use(require('C:/Users/Ale/Desktop/Desk/ISA/APISENSE/middleware')())`
